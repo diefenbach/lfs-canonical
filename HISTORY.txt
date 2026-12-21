@@ -1,0 +1,14 @@
+HISTORY
+=======
+
+1.0.1 (2026-12-21)
+==================
+
+Changed
+
+* Supports django-lfs 2; requires django-lfs >=1.0,<3.
+
+1.0.0 (2026-11-26)
+==================
+
+* First release packaged with pyproject.toml.
